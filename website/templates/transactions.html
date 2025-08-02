@@ -1,0 +1,52 @@
+{% extends "layout.html" %}
+
+{% block title %}
+Transactions
+{% endblock %}
+
+{% block content %}
+<div id="transactions-banner" class="banner">
+    <h2 class="bordered-text">Transactions</h2>
+</div>
+
+<div class="row">
+    <div class="col-sm-6">
+      <div class="card">
+        <div class="card-body">
+          <h5 class="card-title">Earning</h5>
+          <form action="/transactions" method="POST">
+            <div class="form-group mx-auto">
+            <label form="amount">Amount:</label>
+            <br>
+             <input class="form-control" type="number" step="0.01" min="0" name="amount-in" id="amount-in">
+             <br>
+             <label form="details">Details:</label>
+             <input class="form-control" type="text" name="details-in" id="details-in">
+             <br>
+             <button type="submit" class="btn custom-button" id="add-earning-btn" name="button">Add earning</button>
+             </div>
+            </form>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-6">
+      <div class="card">
+        <div class="card-body text-center">
+          <h5 class="card-title">Expense</h5>
+          <form action="/transactions" method="POST">
+            <div class="form-group mx-auto">
+            <label form="amount">Amount:</label>
+            <br>
+             <input class="form-control" type="number" step="0.01" min="0" name="amount-out" id="amount-out">
+             <br>
+             <label form="details">Details:</label>
+             <input class="form-control" type="text" name="details-out" id="details-out">
+             <br>
+             <button type="submit" class="btn custom-button" id="add-expense-btn" name="button">Add expense</button>
+             </div>
+            </form>
+        </div>
+      </div>
+    </div>
+  </div>
+{% endblock %}

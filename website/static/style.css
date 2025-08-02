@@ -1,0 +1,256 @@
+
+body
+{
+    background-color: rgb(175, 197, 205);
+    align-content: center;
+}
+
+
+h1 {
+    font-size: 3vmax;
+}
+
+h2 {
+    font-size: 4vmax;
+}
+
+h3 {
+    font-size: 5vmax;
+}
+
+h4 {
+    font-size: 0.5vmax;
+}
+
+.header 
+{
+    margin-top: 10px;
+    padding-top: 0.2vh;
+    padding-bottom: 0.5vh;
+}
+
+.custom-colour{
+    color: #64CCC5;
+}
+
+.nav-link:hover {
+    color: #fff;
+}
+
+#login{
+    color:#939bf0;
+    &:hover{
+        color:#fff;
+    }
+}
+
+#signUp{
+    color:#c193f0;
+    &:hover{
+        color:#fff;
+    }
+}
+
+#home{
+    color:#62d3be;
+    &:hover{
+        color:#fff;
+    }
+}
+
+#transactions{
+    color:#62c4d3;
+    &:hover{
+        color:#fff;
+    }
+}
+
+#history{
+    color:#62a4d3;
+    &:hover{
+        color:#fff;
+    }
+}
+
+#assets{
+    color:#8398df;
+    &:hover{
+        color:#fff;
+    }
+}
+
+#about{
+    color:#b89ce2;
+    &:hover{
+        color:#fff;
+    }
+}
+
+#logout{
+    color:#c08ad5;
+    &:hover{
+        color:#fff;
+    }
+}
+
+#currentuser{
+    font-family: 'Times New Roman', Times, serif;
+    color:#9f9ea8;
+    &:hover{
+        color:#9f9ea8;
+    }
+}
+#login-button{
+    background-color: #939bf0;
+}
+
+.custom-button{
+    color:#fff;
+    text-align: center;
+    transition: all 0.3s;
+}
+
+.custom-button:hover{
+    transform: scale(1.1);
+}
+
+#signup-button{
+    background-color:#c193f0;
+}
+
+#add-earning-btn{
+    background-color: #44b7e5;
+}
+
+#add-expense-btn{
+    background-color: #d27416;;
+}
+
+.row {
+    width: 90%;
+    margin-left: 5%;
+    margin-right: 5%;
+    margin-top: 4%;
+}
+
+.card {
+    margin-top: 3%;
+    border-radius: 10px;
+}
+
+.mx-auto {
+    max-width: 300px;
+}
+
+.banner {
+    padding: 50px;
+    margin: 20px;
+    border-radius: 25px;
+    text-align: center;
+}
+
+#transactions-banner{
+    background-image: url('./images/jason-leung-SAYzxuS1O3M-unsplash.jpg');
+    background-size: cover;
+    background-position: center;
+    color: #262626;   
+}
+
+#assets-banner{
+    background-image: url('./images/dan-dennis-pZ56pVKd_6c-unsplash.jpg');
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;   
+}
+
+
+.table-head {
+    background-color: rgb(64, 76, 82);
+    color: #ffffff;
+}
+
+.container {
+    vertical-align: middle;
+    width: 29vmax;
+    height: 15vmax;
+    color: #fff;
+    border-radius: 2vmax;
+    font-size: 2vmax;
+    font-family: "Handpaintedfont";
+    text-decoration: none;
+    display: grid;
+    margin-top: 20px;
+    margin-left: 40px;
+    margin-right: 40px;
+    margin-bottom: 40px;
+    place-items: center;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(30vmax, 1fr));
+    gap: 0.5vw;
+    margin-right: 20px;
+}
+
+.grid-item {
+    justify-self: center;
+}
+
+/* To adjust containers by screen size */
+@media only screen and (max-width: 768px) {
+    .container {
+        width: 83%;
+    }
+}
+
+#totalearning {
+    background: url('./images/pexels-monstera-production-6289026.jpg');
+    background-size: cover;
+    background-position: center;
+    color: #000;
+}
+
+#totalexpense {
+    background: url('./images/graphic-concept-with-coins-paper.jpg');
+    background-size: cover;
+    background-position: center;
+    color: #000;
+}
+
+#worth {
+    background: url('./images/pexels-pixabay-534216.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+#earningfont{
+    color: #1b5409;
+}
+
+#expensefont{
+    color: rgb(205, 0, 0);
+}
+
+#home-banner {
+    background-image: url('./images/dynamic-wang-n_L9OtmRhUM-unsplash.jpg');
+    background-size: cover;
+    background-position: center;
+    color: #262626;  
+}
+
+p {
+    margin-bottom: 40px;
+    line-height: 1.5;
+    font-family: Times;
+}
+
+.paratext {
+    font-size: 1.3rem;
+    padding: 2.5vmax;
+    margin-right: 5vw;
+    margin-left: 5vw;
+    text-align: justify;
+}

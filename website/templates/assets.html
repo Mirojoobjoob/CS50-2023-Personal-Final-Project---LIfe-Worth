@@ -1,0 +1,27 @@
+{% extends "layout.html" %}
+
+{% block title %}
+Assets
+{% endblock %}
+
+{% block content %}
+<div id="assets-banner" class="banner">
+    <h3 class="bordered-text">Assets</h3>
+</div>
+
+<div class="grid-container">
+  <div id="totalearning" class="container" class="grid-item">
+      Total Earning
+      <a id="earningfont"><h2>Rs {{ total_earning }}</h2></a>
+  </div>
+  <div id="totalexpense" class="container" class="grid-item">
+      Total Expense
+      <a id="expensefont"><h2>Rs {{ total_expense }}</h2></a>
+  </div>
+  <div id="worth" class="container" class="grid-item">
+      Worth
+      <a id="worthfont"><h2>Rs {{ worth }}</h2></a>
+  </div>
+</div>
+
+{% endblock %}

@@ -1,0 +1,37 @@
+{% extends "layout.html" %}
+
+{% block title %}
+History
+{% endblock %}
+
+{% block content %}
+<table class="table table-striped">
+    <thead class="table-head">
+        <tr>
+            <th>Type</th>
+            <th>Details</th>
+            <th>Amount(Rs)</th>
+            <th>Timestamp(UTC)</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for transaction in transactions %}
+            {% if transaction.type == 'Earning' %}
+                <tr class="table-success">
+                    <td>{{ transaction.type }}</td>
+                    <td>{{ transaction.details }}</td>
+                    <td>{{ '{:,.2f}'.format(transaction.amount) }}</td>
+                    <td>{{ transaction.date }}</td>
+                </tr>
+            {% else %}
+                <tr class="table-danger">
+                    <td>{{ transaction.type }}</td>
+                    <td>{{ transaction.details }}</td>
+                    <td>{{ '{:,.2f}'.format(transaction.amount) }}</td>
+                    <td>{{ transaction.date }}</td>
+                </tr>
+            {% endif %}
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}
